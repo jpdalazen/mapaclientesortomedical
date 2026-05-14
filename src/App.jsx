@@ -405,9 +405,9 @@ export default function App() {
           overflow: 'hidden',
         }}
       >
-        <div style={{ padding: 16, borderBottom: '1px solid #e5e5e5' }}>
-          <h1 style={{ margin: 0, fontSize: 18, fontWeight: 700 }}>
-            Mapa de Clientes
+       <div style={{ padding: 16, borderBottom: '1px solid #e5e5e5' }}>
+          <h1 style={{ margin: 0, fontSize: 18, fontWeight: 700, color: '#171717' }}>
+            Clientes <span style={{ color: '#16a34a' }}>Ortomedical</span>
           </h1>
           <p style={{ margin: '4px 0 0', fontSize: 12, color: '#666' }}>
             {clientes.length} clientes cadastrados
